@@ -28,7 +28,7 @@
         "fakerphp/faker": "^1.23",
         "mockery/mockery": "^1.6",
         "phpunit/phpunit": "^13.4",
-        "zairakai/laravel-dev-tools": "^4.0"
+        "zairakai/laravel-dev-tools": "^5.5"
     },
     "autoload": {
         "psr-4": {
