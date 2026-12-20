@@ -1,17 +1,86 @@
-*.log
-.DS_Store
-.env
-.env.backup
-.idea
+# JetBrains (PhpStorm, WebStorm)
+# ----------------
+.idea/
+.idea_modules/
+*.iml
+*.ipr
+*.iws
+
+# Visual Studio Code and derivatives
+# ----------------
+.vscode/
+.history/
+
+# Other editors
+# ----------------
+.fleet/
+.zed/
+.vs/
+*.sublime-project
+*.sublime-workspace
+.project
+.classpath
+.settings/
+nbproject/
+*.swp
+*.swo
+*~
+
+# AI assistants
+# ----------------
+# Personal instruction files: not published (the KB repositories force them with exceptions)
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+*.local.md
+.claude/settings.local.json
+.aider*
+.cursor/
+.windsurf/
+.continue/
+.codex/
+.gemini/
+
+# Dependencies
+# ----------------
+/vendor
+
+# Build output
+# ----------------
+/build
+
+# Laravel runtime
+# ----------------
+/storage/*.key
+
+# Tests and coverage
+# ----------------
 .phpunit.cache
 .phpunit.result.cache
-/vendor
-/storage/*.key
-Thumbs.db
 
-# Dev Tools - Generated temporary files
+# Logs
+# ----------------
+*.log
+
+# Environment and secrets
+# ----------------
+.env
+.env.backup
+
+# Dev tools
+# ----------------
+# Generated temporary files
 .*.tmp.*
 
-# Dev Tools - Published configs (optional, uncomment to ignore)
+# Published configs (optional, uncomment to ignore)
 # config/dev-tools/
-/build
+
+# Operating system
+# ----------------
+.DS_Store
+Thumbs.db
+
+# Dev Tools temporary files
+# ----------------
+.*.tmp.*
+.dev-tools-backup/
