@@ -1,67 +1,16 @@
 <?php
 
 declare(strict_types=1);
+
 use Zairakai\LaravelDevTools\Rector\RectorBaseConfig;
 
-/**
- * Resolve Rector base config location dynamically.
- *
- * This file MUST:
- * - locate rector.base.php
- * - require it
- * - return a RectorConfig closure
- */
-$fqcn           = RectorBaseConfig::class;
-$projectRoot    = dirname(__DIR__, 2);
-$currentFile    = realpath(__FILE__);
-$baseConfigPath = null;
+$root = dirname(__DIR__, 2);
 
-/**
- * Possible locations of rector.base.php.
- */
-$possibleBaseConfigs = [
-    // Installed as dev tool
-    $projectRoot . '/vendor/zairakai/laravel-dev-tools/config/rector.base.php',
+require $root . '/vendor/autoload.php';
 
-    // Package / testbench context
-    dirname($projectRoot, 2) . '/vendor/zairakai/laravel-dev-tools/config/rector.base.php',
-
-    // Local override (optional)
-    $projectRoot . '/config/rector.base.php',
-];
-
-foreach ($possibleBaseConfigs as $path) {
-    if (! is_file($path)) {
-        continue;
-    }
-
-    if (realpath($path) === $currentFile) {
-        continue;
-    }
-
-    $baseConfigPath = realpath($path);
-
-    break;
-}
-
-if (null === $baseConfigPath) {
-    throw new RuntimeException('Unable to locate rector.base.php');
-}
-
-/**
- * Load base config definition.
- * Must define RectorBaseConfig class.
- */
-require_once $baseConfigPath;
-
-if (! class_exists($fqcn, false)) {
-    throw new RuntimeException(
-        sprintf('RectorBaseConfig not found in "%s"', $baseConfigPath),
-    );
-}
-
-return $fqcn::configure(
-    projectRoot: $projectRoot,
+// Only what is specific to the project: the base configuration is in vendor/zairakai/laravel-dev-tools.
+return RectorBaseConfig::configure(
+    projectRoot: $root,
     extraPaths: [],
     extraSkips: [],
 );

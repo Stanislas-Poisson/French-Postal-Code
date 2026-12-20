@@ -1,5 +1,8 @@
 # Security Policy
 
+> This project follows the [Zairakai Global Security Policy][handbook-security].  
+> Please refer to it for standard protections, response timeline, and contact information.
+
 ## Reporting vulnerabilities
 
 | Channel | Description | Contact / Link |
@@ -33,3 +36,4 @@ Please **do not disclose a vulnerability publicly** until it has been reviewed a
 
 [advisories]: https://github.com/Stanislas-Poisson/French-Postal-Code/security/advisories/new
 [issues]: https://github.com/Stanislas-Poisson/French-Postal-Code/issues
+[handbook-security]: https://gitlab.com/zairakai/handbook/-/blob/main/SECURITY.md

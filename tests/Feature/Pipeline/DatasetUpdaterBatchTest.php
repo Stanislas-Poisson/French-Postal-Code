@@ -116,7 +116,7 @@ final class DatasetUpdaterBatchTest extends TestCase
     #[Test]
     public function it_ignores_a_city_that_no_longer_exists_when_geocoding(): void
     {
-        (new GeocodeCityJob(999_999))->handle($this->app->make(GeocodeCityWithNominatim::class), $this->app->make(UpdateProgress::class));
+        new GeocodeCityJob(999_999)->handle($this->app->make(GeocodeCityWithNominatim::class), $this->app->make(UpdateProgress::class));
 
         $this->assertSame(0, City::query()->count());
     }

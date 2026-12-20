@@ -1,4 +1,6 @@
-<div align="center">
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Stanislas-Poisson/French-Postal-Code/main/assets/banner.png" width="720" alt="French Postal Code: regions, departments, communes and postal codes of France" />
+</p>
 
 # French Postal Code
 
@@ -10,8 +12,6 @@
 [![PHP 8.4][badge-php]][composer]
 [![Laravel 13][badge-laravel]][composer]
 [![PHPStan max][badge-phpstan]][phpstan]
-
-</div>
 
 ---
 
@@ -136,9 +136,7 @@ The matching `php artisan` commands:
 
 The exports are attached to the [releases][releases] of the repository and published on [data.gouv.fr][data-gouv]. They contain one file per table, in CSV, JSON and SQL. A new version is published by itself, from the kind of change: **patch** when only the GPS points moved (at most once a week, on Monday), **minor** when anything else changed (at once), **major** when the structure of the files changed (reviewed by hand, see [`docs/release.md`][release]).
 
-![Content of the dataset][img-dataset]
-
-![Statistics of the dataset on data.gouv.fr][img-data-gouv] ![Statistics of the repository on GitHub][img-github]
+![French Postal Code: languages and key figures][img-card]
 
 ## Development
 
@@ -158,8 +156,6 @@ See also [`CONTRIBUTING.md`][contributing], [`SECURITY.md`][security] and the [c
 
 ---
 
-<div align="center">
-
 Made by Stanislas Poisson _(Zairakai)_
 
 [![GitHub][badge-github]][github]
@@ -168,8 +164,6 @@ Made by Stanislas Poisson _(Zairakai)_
 [![Twitch][badge-twitch]][twitch]
 [![Linktree][badge-linktree]][linktree]
 [![Support the stream][badge-support]][support]
-
-</div>
 
 [ban]: https://adresse.data.gouv.fr/
 [nominatim]: https://nominatim.org/
@@ -209,6 +203,4 @@ Made by Stanislas Poisson _(Zairakai)_
 [badge-twitch]: https://img.shields.io/badge/Twitch-9146ff?style=flat-square&logo=twitch&logoColor=white
 [badge-linktree]: https://img.shields.io/badge/Linktree-43e55e?style=flat-square&logo=linktree&logoColor=white
 [badge-support]: https://img.shields.io/badge/Support_the_stream-ff5a5f?style=flat-square&logo=githubsponsors&logoColor=white
-[img-data-gouv]: https://raw.githubusercontent.com/Stanislas-Poisson/Stanislas-Poisson/main/assets/projects/french-postal-code-datagouv.svg
-[img-github]: https://raw.githubusercontent.com/Stanislas-Poisson/Stanislas-Poisson/main/assets/projects/french-postal-code-github.svg
-[img-dataset]: https://raw.githubusercontent.com/Stanislas-Poisson/Stanislas-Poisson/main/assets/projects/french-postal-code-dataset.svg
+[img-card]: https://raw.githubusercontent.com/Stanislas-Poisson/Stanislas-Poisson/main/assets/projects/french-postal-code.svg

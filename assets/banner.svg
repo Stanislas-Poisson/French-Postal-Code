@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
+<defs><linearGradient id="bn-french-postal-code" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#10245A"/><stop offset="1" stop-color="#08122F"/></linearGradient><clipPath id="rc-french-postal-code"><rect width="1280" height="640" rx="32"/></clipPath></defs>
+<g clip-path="url(#rc-french-postal-code)">
+<rect width="1280" height="640" fill="url(#bn-french-postal-code)"/>
+<ellipse cx="640" cy="-200" rx="900" ry="320" fill="#FFFFFF" fill-opacity=".09"/>
+<g transform="matrix(0.5,0,0,0.5,120,160)">
+<defs><linearGradient id="bg-french-postal-code" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3B82F6"/><stop offset="1" stop-color="#1D4ED8"/></linearGradient><clipPath id="clip-french-postal-code"><path d="M512,112C512,50 462,0 400,0H112C50,0 0,50 0,112V400C0,462 50,512 112,512H400C462,512 512,462 512,400Z"/></clipPath></defs>
+<path d="M512,112C512,50 462,0 400,0H112C50,0 0,50 0,112V400C0,462 50,512 112,512H400C462,512 512,462 512,400Z" fill="url(#bg-french-postal-code)"/>
+<g clip-path="url(#clip-french-postal-code)"><ellipse cx="256" cy="-120" rx="380" ry="260" fill="#FFFFFF" fill-opacity=".10"/></g>
+<path d="M512,112C512,50 462,0 400,0H112C50,0 0,50 0,112V400C0,462 50,512 112,512H400C462,512 512,462 512,400Z" fill="none" stroke="#FFFFFF" stroke-opacity=".22" stroke-width="4" transform="translate(2 2) scale(.992)"/>
+<rect x="64" y="64" width="384" height="398" rx="96" fill="#000000" fill-opacity=".14"/>
+<rect x="64" y="64" width="384" height="384" rx="96" fill="#FFFFFF" fill-opacity=".20" stroke="#FFFFFF" stroke-opacity=".45" stroke-width="3"/>
+<g transform="translate(256 256) scale(0.6510) translate(-256.0 -232.0)"><g fill="none" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+<path d="M278.8,54.2L298.7,66.6L327.2,85.2L345.7,91.4L372.7,118.3L386.9,120.4L441.0,140.2L423.9,196.9L404.0,209.3L381.2,252.7L405.4,267.1L406.8,300.2L405.4,333.3L421.1,354.0L401.2,378.8L361.3,376.7L335.7,370.5L295.8,385.0L293.0,409.8L261.7,409.8L227.5,395.3L187.7,385.0L156.4,370.5L173.5,320.9L173.5,279.5L153.5,238.2L136.5,213.4L116.5,194.8L85.2,188.6L72.4,180.3L71.0,159.6L108.0,145.2L145.0,153.4L163.5,153.4L153.5,126.6L170.6,110.0L176.3,124.5L210.5,118.3L241.8,97.6L253.2,64.5Z" />
+</g>
+<circle cx="301.5" cy="318.0" r="6.5" fill="#FFFFFF" />
+<circle cx="244.6" cy="141.9" r="6.5" fill="#FFFFFF" />
+<circle cx="272.2" cy="258.3" r="6.5" fill="#FFFFFF" />
+<circle cx="299.5" cy="99.3" r="6.5" fill="#FFFFFF" />
+<circle cx="270.5" cy="295.2" r="6.5" fill="#FFFFFF" />
+<circle cx="401.7" cy="160.5" r="6.5" fill="#FFFFFF" />
+<circle cx="373.9" cy="225.2" r="6.5" fill="#FFFFFF" />
+<circle cx="348.4" cy="354.6" r="6.5" fill="#FFFFFF" />
+<circle cx="206.5" cy="259.9" r="6.5" fill="#FFFFFF" />
+<circle cx="265.1" cy="330.0" r="6.5" fill="#FFFFFF" />
+<circle cx="104.7" cy="175.4" r="6.5" fill="#FFFFFF" />
+<circle cx="272.7" cy="165.3" r="6.5" fill="#FFFFFF" />
+<circle cx="221.2" cy="138.6" r="6.5" fill="#FFFFFF" />
+<circle cx="290.8" cy="348.0" r="6.5" fill="#FFFFFF" />
+<circle cx="251.6" cy="313.6" r="6.5" fill="#FFFFFF" />
+<circle cx="204.7" cy="333.7" r="6.5" fill="#FFFFFF" />
+<circle cx="357.7" cy="301.2" r="6.5" fill="#FFFFFF" />
+<circle cx="205.5" cy="304.7" r="6.5" fill="#FFFFFF" />
+<circle cx="174.9" cy="226.9" r="6.5" fill="#FFFFFF" />
+<circle cx="311.4" cy="260.7" r="6.5" fill="#FFFFFF" />
+<circle cx="242.3" cy="344.6" r="6.5" fill="#FFFFFF" />
+<circle cx="310.6" cy="337.8" r="6.5" fill="#FFFFFF" />
+<circle cx="199.7" cy="283.2" r="6.5" fill="#FFFFFF" />
+<circle cx="200.5" cy="353.9" r="6.5" fill="#FFFFFF" />
+<circle cx="326.8" cy="310.1" r="6.5" fill="#FFFFFF" />
+<circle cx="341.2" cy="115.3" r="6.5" fill="#FFFFFF" />
+<circle cx="359.7" cy="260.7" r="6.5" fill="#FFFFFF" />
+<circle cx="317.3" cy="203.8" r="6.5" fill="#FFFFFF" />
+<circle cx="234.2" cy="285.4" r="6.5" fill="#FFFFFF" />
+<circle cx="174.1" cy="200.0" r="6.5" fill="#FFFFFF" />
+<circle cx="373.9" cy="203.2" r="6.5" fill="#FFFFFF" />
+<circle cx="371.8" cy="282.6" r="6.5" fill="#FFFFFF" />
+<circle cx="291.5" cy="254.7" r="6.5" fill="#FFFFFF" />
+<circle cx="296.2" cy="179.1" r="6.5" fill="#FFFFFF" />
+<circle cx="291.4" cy="146.6" r="6.5" fill="#FFFFFF" />
+<circle cx="360.3" cy="141.6" r="6.5" fill="#FFFFFF" />
+<circle cx="296.0" cy="223.0" r="6.5" fill="#FFFFFF" />
+<circle cx="352.3" cy="161.1" r="6.5" fill="#FFFFFF" />
+<circle cx="239.6" cy="380.1" r="6.5" fill="#FFFFFF" />
+<circle cx="229.3" cy="258.9" r="6.5" fill="#FFFFFF" />
+<circle cx="333.0" cy="279.0" r="6.5" fill="#FFFFFF" />
+<circle cx="180.7" cy="349.4" r="6.5" fill="#FFFFFF" />
+<circle cx="262.3" cy="101.8" r="6.5" fill="#FFFFFF" />
+<circle cx="157.7" cy="186.2" r="6.5" fill="#FFFFFF" />
+<circle cx="344.9" cy="194.8" r="6.5" fill="#FFFFFF" />
+<circle cx="251.0" cy="257.4" r="6.5" fill="#FFFFFF" />
+<circle cx="374.2" cy="165.5" r="6.5" fill="#FFFFFF" />
+<circle cx="201.2" cy="142.5" r="6.5" fill="#FFFFFF" />
+<circle cx="322.4" cy="239.9" r="6.5" fill="#FFFFFF" />
+<circle cx="325.4" cy="352.3" r="6.5" fill="#FFFFFF" />
+<circle cx="291.0" cy="284.0" r="6.5" fill="#FFFFFF" />
+<circle cx="180.5" cy="174.0" r="6.5" fill="#FFFFFF" />
+<circle cx="223.9" cy="365.1" r="6.5" fill="#FFFFFF" />
+<circle cx="351.5" cy="237.6" r="6.5" fill="#FFFFFF" />
+<circle cx="311.7" cy="116.4" r="6.5" fill="#FFFFFF" />
+<circle cx="227.3" cy="205.5" r="28" fill="none" stroke="#FFFFFF" stroke-width="11" stroke-opacity=".6" />
+<circle cx="227.3" cy="205.5" r="11.8" fill="#FFFFFF" fill-opacity=".6" />
+</g>
+</g>
+<text x="440" y="270" font-family="'Segoe UI', 'DejaVu Sans', sans-serif" font-weight="700" font-size="66" fill="#FFFFFF">French Postal Code</text>
+<text x="444" y="340" font-family="'Segoe UI', 'DejaVu Sans', sans-serif" font-size="30" fill="#FFFFFF" fill-opacity=".85">The regions, departments, communes and</text>
+<text x="444" y="380" font-family="'Segoe UI', 'DejaVu Sans', sans-serif" font-size="30" fill="#FFFFFF" fill-opacity=".85">postal codes of France, with one GPS point per</text>
+<text x="444" y="420" font-family="'Segoe UI', 'DejaVu Sans', sans-serif" font-size="30" fill="#FFFFFF" fill-opacity=".85">postal code, rebuilt from official open data.</text>
+<rect x="120" y="458" width="195" height="52" rx="26" fill="#FFFFFF" fill-opacity=".18" stroke="#FFFFFF" stroke-opacity=".40" stroke-width="2"/><text x="217.5" y="493" text-anchor="middle" font-family="'DejaVu Sans', sans-serif" font-size="24" fill="#FFFFFF">Open data</text>
+<rect x="331" y="458" width="242" height="52" rx="26" fill="#FFFFFF" fill-opacity=".18" stroke="#FFFFFF" stroke-opacity=".40" stroke-width="2"/><text x="452" y="493" text-anchor="middle" font-family="'DejaVu Sans', sans-serif" font-size="24" fill="#FFFFFF">Postal codes</text>
+<rect x="589" y="458" width="102" height="52" rx="26" fill="#FFFFFF" fill-opacity=".18" stroke="#FFFFFF" stroke-opacity=".40" stroke-width="2"/><text x="640" y="493" text-anchor="middle" font-family="'DejaVu Sans', sans-serif" font-size="24" fill="#FFFFFF">GPS</text>
+<rect x="707" y="458" width="133" height="52" rx="26" fill="#FFFFFF" fill-opacity=".18" stroke="#FFFFFF" stroke-opacity=".40" stroke-width="2"/><text x="773.5" y="493" text-anchor="middle" font-family="'DejaVu Sans', sans-serif" font-size="24" fill="#FFFFFF">INSEE</text>
+</g>
+<rect x="2" y="2" width="1276" height="636" rx="30" fill="none" stroke="#94A3B8" stroke-opacity=".55" stroke-width="4"/>
+</svg>
