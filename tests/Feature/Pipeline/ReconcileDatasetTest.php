@@ -130,7 +130,7 @@ final class ReconcileDatasetTest extends TestCase
     {
         $snapshotIds = [];
 
-        foreach (Snapshot::query()->get() as $snapshot) {
+        foreach (Snapshot::all() as $snapshot) {
             $snapshotIds[] = $snapshot->id;
         }
 

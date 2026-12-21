@@ -24,5 +24,4 @@ include vendor/zairakai/laravel-dev-tools/tools/make/core.mk
 # deploy: ## Deploy the application
 # 	@echo "Deploying application…"
 
-# Project targets: the Docker runtime, the database and the dataset
-include .make/docker.mk .make/database.mk .make/dataset.mk
+# The project targets (the Docker runtime, the database and the dataset) are in .make/*.mk: laravel-dev-tools loads them.

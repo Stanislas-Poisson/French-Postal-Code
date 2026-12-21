@@ -98,7 +98,7 @@ final class ImportCitiesTest extends TestCase
         $this->assertSame(1, $updated);
         $this->assertSame(2, $filled);
 
-        foreach (City::query()->get() as $city) {
+        foreach (City::all() as $city) {
             $this->assertSame(47.3943, $city->latitude);
             $this->assertSame(CoordinateSource::CommuneCentre, $city->coordinate_source);
         }

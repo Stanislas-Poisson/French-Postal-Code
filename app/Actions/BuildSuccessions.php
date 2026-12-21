@@ -57,7 +57,7 @@ final class BuildSuccessions
 
         // What the events no longer give is removed.
         foreach (array_chunk(array_merge(...array_values($available)), self::CHUNK_SIZE) as $ids) {
-            CommuneSuccession::query()->whereIn('id', $ids)->delete();
+            CommuneSuccession::query()->whereKey($ids)->delete();
         }
 
         return $count;

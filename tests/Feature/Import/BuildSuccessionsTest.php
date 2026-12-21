@@ -99,7 +99,7 @@ final class BuildSuccessionsTest extends TestCase
 
         // What the next import does: the events are replaced by new ones, the successions are built again.
         CommuneSuccession::query()->update(['commune_event_id' => null]);
-        $events = CommuneEvent::query()->get()->map(fn (CommuneEvent $communeEvent): array => $communeEvent->only([
+        $events = CommuneEvent::all()->map(fn (CommuneEvent $communeEvent): array => $communeEvent->only([
             'snapshot_id', 'modality', 'effective_date', 'kind_before', 'code_before', 'name_before', 'kind_after', 'code_after', 'name_after',
         ]))->all();
         CommuneEvent::query()->delete();
