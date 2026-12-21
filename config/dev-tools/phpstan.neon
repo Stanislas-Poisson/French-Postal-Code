@@ -1,15 +1,14 @@
-# PHPStan configuration (laravel-dev-tools, application mode)
-# The package app.neon cannot be included as is: its Larastan include is relative to the package directory.
+# The application: Larastan, the rules of laravel-dev-tools, and the errors accepted (baseline.neon).
 includes:
-    - vendor/larastan/larastan/extension.neon
-    - vendor/zairakai/laravel-dev-tools/config/base.neon
-    - config/dev-tools/baseline.neon
+    - ../../vendor/larastan/larastan/extension.neon
+    - ../../vendor/zairakai/laravel-dev-tools/config/phpstan.neon
+    - baseline.neon
 
 parameters:
     paths:
-        - app
-        - tests
-    tmpDir: build/phpstan
+        - ../../app
+        - ../../tests
+    tmpDir: ../../build/phpstan
     # Strict rules of php-dev-tools that this project does not follow yet. TEMPORARY: reduce this list rule by rule.
     ignoreErrors:
         -

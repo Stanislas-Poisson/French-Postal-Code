@@ -15,7 +15,7 @@ final class BanAddressParserTest extends TestCase
     #[Test]
     public function it_skips_the_addresses_without_position(): void
     {
-        $addresses = iterator_to_array((new BanAddressParser(new CsvFile))->parse(__DIR__ . '/../../Fixtures/ban/adresses-37.csv.gz'), false);
+        $addresses = iterator_to_array(new BanAddressParser(new CsvFile)->parse(__DIR__ . '/../../Fixtures/ban/adresses-37.csv.gz'), false);
 
         // The fixture holds 49 lines: the one without longitude and latitude is not returned.
         $this->assertCount(48, $addresses);
@@ -26,7 +26,7 @@ final class BanAddressParserTest extends TestCase
     #[Test]
     public function it_streams_the_addresses_of_a_gzip_department_file(): void
     {
-        $addresses = iterator_to_array((new BanAddressParser(new CsvFile))->parse(__DIR__ . '/../../Fixtures/ban/adresses-37.csv.gz'), false);
+        $addresses = iterator_to_array(new BanAddressParser(new CsvFile)->parse(__DIR__ . '/../../Fixtures/ban/adresses-37.csv.gz'), false);
 
         $tours         = array_filter($addresses, static fn (BanAddressPoint $banAddressPoint): bool => '37261' === $banAddressPoint->inseeCode);
         $perPostalCode = array_count_values(array_map(static fn (BanAddressPoint $banAddressPoint): string => $banAddressPoint->postalCode, $tours));

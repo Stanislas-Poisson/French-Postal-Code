@@ -1,5 +1,8 @@
 # Contributing
 
+> This project follows the [Zairakai Global Contributing Guide][handbook-contributing].  
+> Please read it before contributing. The sections below document the workflow of this repository.
+
 Thank you for helping. The sections below describe the workflow of this repository.
 
 ---
@@ -13,7 +16,7 @@ Thank you for helping. The sections below describe the workflow of this reposito
 | **3. Code** | *(your IDE)* | Write the change and its tests. |
 | **4. Quality** | `make quality` | Run the full quality gate. |
 | **5. Test** | `make test` | Make sure all the tests pass. |
-| **6. Commit** | `git commit -m "type(scope): #TICKET subject"` | Use the [Conventional Commits][conventional-commits] format, in English, 72 characters at most. |
+| **6. Commit** | `git commit -m "type(scope): #TICKET subject"` | Use the [Conventional Commits][conventional-commits] format, in English, with a subject of 50 characters at most after the ticket. |
 | **7. Rebase** | `git rebase develop` | Keep the branch up to date with `develop`. |
 | **8. Push** | `git push origin feature/#TICKET-name` | Push and open a pull request to `develop`. |
 
@@ -37,3 +40,4 @@ A pull request needs a review and a green `ci` check, and is merged with a merge
 The code follows `declare(strict_types=1)`, `final` classes and explicit types. The tests never call the network: use `Http::fake()` and small sample files. The architecture is described in [`docs/architecture.md`](docs/architecture.md).
 
 [conventional-commits]: https://www.conventionalcommits.org/
+[handbook-contributing]: https://gitlab.com/zairakai/handbook/-/blob/main/CONTRIBUTING.md

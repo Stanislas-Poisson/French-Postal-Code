@@ -23,7 +23,7 @@ final class InseeParsersTest extends TestCase
     #[Test]
     public function it_parses_the_communes_of_the_overseas_collectivities(): void
     {
-        $communes = iterator_to_array((new CommuneParser(new CsvFile))->parseOverseas(self::FIXTURES . 'v_commune_comer.csv'), false);
+        $communes = iterator_to_array(new CommuneParser(new CsvFile)->parseOverseas(self::FIXTURES . 'v_commune_comer.csv'), false);
 
         $this->assertCount(2, $communes);
         $this->assertSame('97501', $communes[0]->inseeCode);
@@ -34,7 +34,7 @@ final class InseeParsersTest extends TestCase
     #[Test]
     public function it_parses_the_current_communes_with_their_kind_and_parent(): void
     {
-        $communes = iterator_to_array((new CommuneParser(new CsvFile))->parseCurrent(self::FIXTURES . 'v_commune.csv'), false);
+        $communes = iterator_to_array(new CommuneParser(new CsvFile)->parseCurrent(self::FIXTURES . 'v_commune.csv'), false);
         $byKey    = [];
 
         foreach ($communes as $commune) {
@@ -74,7 +74,7 @@ final class InseeParsersTest extends TestCase
     #[Test]
     public function it_parses_the_movements_of_the_saint_florent_case(): void
     {
-        $movements = iterator_to_array((new MovementParser(new CsvFile))->parse(self::FIXTURES . 'v_mvt_commune.csv'), false);
+        $movements = iterator_to_array(new MovementParser(new CsvFile)->parse(self::FIXTURES . 'v_mvt_commune.csv'), false);
 
         $absorbed = array_values(array_filter(
             $movements,
@@ -92,7 +92,7 @@ final class InseeParsersTest extends TestCase
     #[Test]
     public function it_parses_the_regions(): void
     {
-        $regions = iterator_to_array((new RegionParser(new CsvFile))->parse(self::FIXTURES . 'v_region.csv'), false);
+        $regions = iterator_to_array(new RegionParser(new CsvFile)->parse(self::FIXTURES . 'v_region.csv'), false);
 
         $this->assertCount(3, $regions);
         $this->assertSame('24', $regions[1]->code);
@@ -103,7 +103,7 @@ final class InseeParsersTest extends TestCase
     #[Test]
     public function it_parses_the_validity_periods_since_1943(): void
     {
-        $history       = iterator_to_array((new CommuneParser(new CsvFile))->parseHistory(self::FIXTURES . 'v_commune_depuis_1943.csv'), false);
+        $history       = iterator_to_array(new CommuneParser(new CsvFile)->parseHistory(self::FIXTURES . 'v_commune_depuis_1943.csv'), false);
         $byCodeAndName = [];
 
         foreach ($history as $entry) {

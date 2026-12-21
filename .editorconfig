@@ -1,18 +1,29 @@
+# EditorConfig: https://editorconfig.org
 root = true
 
 [*]
 charset = utf-8
 end_of_line = lf
-indent_size = 4
+indent_size = 2
 indent_style = space
 insert_final_newline = true
 trim_trailing_whitespace = true
 
+# PHP: PER Coding Style (4 spaces, soft limit of 120 columns)
+[*.php]
+indent_size = 4
+max_line_length = 120
+
+# Shell and Bats: Google Shell Style Guide (2 spaces, 80 columns)
+[*.{bash,bats,sh}]
+indent_size = 2
+max_line_length = 80
+
+# Markdown: two trailing spaces are a line break
 [*.md]
 trim_trailing_whitespace = false
+indent_size = unset
 
-[*.{yml,yaml}]
-indent_size = 2
-
-[{compose,docker-compose}.{yml,yaml}]
-indent_size = 4
+# Make requires tabs
+[{Makefile,*.mk}]
+indent_style = tab

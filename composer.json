@@ -19,16 +19,16 @@
     "license": "MIT",
     "require": {
         "php": "^8.4",
-        "laravel/framework": "^13.17",
-        "laravel/horizon": "^5.50",
-        "laravel/tinker": "^3.0",
-        "league/csv": "^9.0"
+        "laravel/framework": "^13.48",
+        "laravel/horizon": "^5.52",
+        "laravel/tinker": "^3.2",
+        "league/csv": "^9.31.1"
     },
     "require-dev": {
-        "fakerphp/faker": "^1.23",
-        "mockery/mockery": "^1.6",
-        "phpunit/phpunit": "^13.4",
-        "zairakai/laravel-dev-tools": "^4.0"
+        "fakerphp/faker": "^1.24.1",
+        "mockery/mockery": "^1.6.15",
+        "phpunit/phpunit": "^13.5.4",
+        "zairakai/laravel-dev-tools": "^5.11"
     },
     "autoload": {
         "psr-4": {
@@ -55,14 +55,19 @@
         "analyse": "bash vendor/zairakai/laravel-dev-tools/scripts/phpstan.sh",
         "analyse:baseline": "GENERATE_BASELINE=true bash vendor/zairakai/laravel-dev-tools/scripts/phpstan.sh",
         "cs": "bash vendor/zairakai/laravel-dev-tools/scripts/cs-check.sh",
-        "cs-fix": "bash vendor/zairakai/laravel-dev-tools/scripts/cs-fix.sh",
+        "cs-fix": "@cs:fix",
         "insights": "bash vendor/zairakai/laravel-dev-tools/scripts/insights.sh",
         "insights:fix": "bash vendor/zairakai/laravel-dev-tools/scripts/insights.sh --fix",
         "markdown": "bash vendor/zairakai/laravel-dev-tools/scripts/markdownlint.sh",
         "markdown:fix": "bash vendor/zairakai/laravel-dev-tools/scripts/markdownlint.sh --fix",
         "phpmetrics": "bash vendor/zairakai/laravel-dev-tools/scripts/phpmetrics.sh",
-        "quality-fast": "bash vendor/zairakai/laravel-dev-tools/scripts/ci-quality.sh",
+        "quality-fast": "@quality:fast",
         "rector": "bash vendor/zairakai/laravel-dev-tools/scripts/rector-check.sh",
+        "doctor": "bash vendor/zairakai/laravel-dev-tools/scripts/doctor.sh",
+        "quality-fix": "@quality:fix",
+        "rector-fix": "@rector:fix",
+        "spread-fix": "@spread:fix",
+        "spread:fix": "bash vendor/zairakai/laravel-dev-tools/scripts/spread-fix.sh",
         "rector:fix": "bash vendor/zairakai/laravel-dev-tools/scripts/rector-fix.sh",
         "test:coverage": "COVERAGE=true bash vendor/zairakai/laravel-dev-tools/scripts/test.sh",
         "test:unit": "TESTSUITE=Unit bash vendor/zairakai/laravel-dev-tools/scripts/test.sh",

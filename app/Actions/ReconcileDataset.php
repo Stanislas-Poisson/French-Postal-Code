@@ -53,7 +53,7 @@ final readonly class ReconcileDataset
         );
 
         if ($reconciliationReport->isComplete()) {
-            Snapshot::query()->whereIn('id', $snapshotIds)->update(['complete' => true]);
+            Snapshot::query()->whereKey($snapshotIds)->update(['complete' => true]);
         }
 
         return $reconciliationReport;
