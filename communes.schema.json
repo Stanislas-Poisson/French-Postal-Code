@@ -3,7 +3,7 @@
   "name": "communes",
   "title": "Communes",
   "description": "Les communes et les arrondissements municipaux (Paris, Lyon, Marseille).",
-  "version": "4.1.6",
+  "version": "4.1.7",
   "missingValues": [
     ""
   ],
