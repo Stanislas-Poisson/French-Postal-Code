@@ -84,6 +84,18 @@
     },
     "config": {
         "optimize-autoloader": true,
+        "policy": {
+            "advisories": {
+                "ignore-severity": {
+                    "low": {
+                        "on-audit": false
+                    },
+                    "medium": {
+                        "on-audit": false
+                    }
+                }
+            }
+        },
         "preferred-install": "dist",
         "sort-packages": true,
         "allow-plugins": {
